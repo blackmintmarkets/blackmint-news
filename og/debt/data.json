@@ -1,17 +1,17 @@
 {
- "debt_date": "2026-11-30",
+ "debt_date": "2026-12-01",
  "figures": {
-  "date": "Nov 30, 2026",
-  "debt_full": "$40,906,043,927,527",
-  "debt_tr": "$40.91 trillion",
-  "grow_day": "$6.81B",
+  "date": "Dec 1, 2026",
+  "debt_full": "$40,849,591,170,710",
+  "debt_tr": "$40.85 trillion",
+  "grow_day": "$6.64B",
   "int_day": "$3.76B",
   "int_to": "Oct 2026",
   "int_yr": "$1.37T",
-  "pp": "$119,684",
+  "pp": "$119,518",
   "rate": "3.58%"
  },
  "interest_to": "2026-10-31",
- "key": "650ce49d9de7",
+ "key": "24bb1ecc8953",
  "source": "treasury"
 }
